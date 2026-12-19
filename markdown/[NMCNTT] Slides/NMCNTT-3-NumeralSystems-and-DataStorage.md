@@ -2,13 +2,12 @@
 title: "NMCNTT 3-NumeralSystems and DataStorage"
 source: "[NMCNTT] Slides/NMCNTT 3-NumeralSystems and DataStorage.pdf"
 type: pdf
-pages: 94
+pages: 107
 ---
+
 # NMCNTT 3-NumeralSystems and DataStorage
 
-
 <!-- page: 1 -->
-
 ![Hình trang 1](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0001_001.jpeg)
 
 ### Session 2: Numeral Systems and
@@ -17,15 +16,16 @@ pages: 94
 
 ---
 
-<!-- page: 2 -->
+---
 
+<!-- page: 2 -->
 ## Content
 
 - Bits and their Storage
-    - Bits, Gates.
+    - Bits, Gates, Flip-Flop
 - Main Memory
 - Representing Information as Bit Patterns
-    - Text, number, images, sound.
+    - Text, number, images, sound
 - Binary System
 - Storing Integers
 - Storing Fractions
@@ -33,27 +33,31 @@ pages: 94
 
 ---
 
-<!-- page: 3 -->
+---
 
+<!-- page: 3 -->
 ## Question
 
 - How computers store data?
     - Number, text, image, sound, video
-- How computers can maping data to the real world?
+- How computers can mapping data to the real world?
+
+---
 
 ---
 
 <!-- page: 4 -->
-
 ## Bits and their storage
 
 - Bits
 - Gates
+- Flip-flop
+
+---
 
 ---
 
 <!-- page: 5 -->
-
 ## Bits
 
 - Binary uses two digits: 0 and 1.
@@ -63,8 +67,9 @@ pages: 94
 
 ---
 
-<!-- page: 6 -->
+---
 
+<!-- page: 6 -->
 ## Bits
 
 - Why using 2 digits 0 and 1 to encode data?
@@ -74,8 +79,9 @@ pages: 94
 
 ---
 
-<!-- page: 7 -->
+---
 
+<!-- page: 7 -->
 ## Bits
 
 - Easily to encode:
@@ -88,8 +94,191 @@ pages: 94
 
 ---
 
-<!-- page: 8 -->
+---
 
+<!-- page: 8 -->
+## Bits – Boolean Operations
+
+- An operation that manipulates one or more
+
+*true/false* values
+
+    - Bit 0 ~ False
+    - Bit 1 ~ True
+- Specific operations: AND, OR, XOR, NOT
+- Why Boolean operations?
+    - Computers are built by small components
+    - These components can process Boolean operations quite fast
+
+---
+
+---
+
+<!-- page: 9 -->
+## Flip-Flop
+
+- A circuit is built from gates that can store one bit
+- A circuit produces output (or “preserved”) 0
+
+### or 1, but remain constant until the pulse from another circuit makes it change to another value
+
+![Hình trang 15](Slides-NumeralSystems-and-DataStorage.assets/p0015_009.png)
+
+    - One input line is used to set its stored value to 1 (output is 1)
+    - One input line is used to set its stored value to 0 (output is 0)
+    - While both input lines are 0, the most recently stored value is preserved
+
+*source: Computer Science - An Overview, 12e*
+
+---
+
+---
+
+<!-- page: 10 -->
+## A simple flip-flop circuit
+
+![Hình trang 16](Slides-NumeralSystems-and-DataStorage.assets/p0016_010.png)
+
+---
+
+---
+
+<!-- page: 11 -->
+## Flip-Flop
+
+- Setting the output of a flip-flop to 1
+
+![Hình trang 17](Slides-NumeralSystems-and-DataStorage.assets/p0017_011.png)
+
+![Hình trang 17](Slides-NumeralSystems-and-DataStorage.assets/p0017_012.png)
+
+*Source: Computer Science - An Overview, 12e*
+
+---
+
+---
+
+<!-- page: 12 -->
+## Flip-Flop
+
+- Setting the output of a flip-flop to 0
+
+![Hình trang 18](Slides-NumeralSystems-and-DataStorage.assets/p0018_013.png)
+
+*Nguồn: Computer Science - An Overview, 12e*
+
+---
+
+---
+
+<!-- page: 13 -->
+## Quiz - Flip-Flop?
+
+- If upper input is 1 and lower input is 0, what is the output?
+
+![Hình trang 19](Slides-NumeralSystems-and-DataStorage.assets/p0019_014.png)
+
+*Source: Computer Science - An Overview, 12e*
+
+---
+
+---
+
+<!-- page: 14 -->
+## Quiz- Flip-Flop?
+
+![Hình trang 20](Slides-NumeralSystems-and-DataStorage.assets/p0020_015.png)
+
+*Source*：*wikipedia*
+
+---
+
+---
+
+<!-- page: 15 -->
+## Flip-flop - Activity
+
+![Hình trang 21](Slides-NumeralSystems-and-DataStorage.assets/p0021_016.png)
+
+---
+
+---
+
+<!-- page: 16 -->
+## Example 1
+
+- 01101011
+    - Signed bit: 0
+    - Exponent: 110
+    - Mantissa: 1011
+    - .1011
+    - 110 = 2 (excess with 3-bit)
+    - 10.11 = 2 ¾
+
+---
+
+---
+
+<!-- page: 17 -->
+## Example 2
+
+- 00111100
+    - Signed bit: 0
+    - Exponent: 011
+    - Mantissa: 1100
+    - .1100
+    - 011 = -1 (excess with 3-bit)
+    - .01100 = 3/8
+
+---
+
+---
+
+<!-- page: 18 -->
+## Example 3
+
+- Encode 1⅛
+    - Convert to binary 1.001
+    - Mantissa: _ _ _ _ 1 0 0 1
+      - From left to right, start with leftmost bit 1
+    - Radix point: from .1001 to 1.001
+    - Exponent: +1 = 101 (excess 3-bit)
+    - Signed bit: 0
+    - 1 ⅛ = 01011001
+
+---
+
+---
+
+<!-- page: 19 -->
+## Encoding the value 2 5⁄8
+
+      - Truncation error
+
+![Hình trang 79](Slides-NumeralSystems-and-DataStorage.assets/p0079_037.png)
+
+0 110 1010
+
+21/2
+
+**21/2 + 1/8 + 1/8 = ?**
+
+---
+
+---
+
+<!-- page: 20 -->
+## Quiz
+
+- The following bytes were originally encoded using odd parity. In which of them do you know that an error has occurred?
+
+![Hình trang 95](Slides-NumeralSystems-and-DataStorage.assets/p0095_042.png)
+
+---
+
+---
+
+<!-- page: 21 -->
 ## Bits – Boolean Operations
 
 ![Hình trang 8](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0008_002.png)
@@ -98,8 +287,9 @@ pages: 94
 
 ---
 
-<!-- page: 9 -->
+---
 
+<!-- page: 22 -->
 ## Gates
 
 - A device that computes a Boolean operation
@@ -115,8 +305,9 @@ pages: 94
 
 ---
 
-<!-- page: 10 -->
+---
 
+<!-- page: 23 -->
 ## A pictorial representation of
 
 ## gates
@@ -127,8 +318,9 @@ pages: 94
 
 ---
 
-<!-- page: 11 -->
+---
 
+<!-- page: 24 -->
 ## Example – Simple circuit
 
 ![Hình trang 11](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0011_006.png)
@@ -137,8 +329,9 @@ pages: 94
 
 ---
 
-<!-- page: 12 -->
+---
 
+<!-- page: 25 -->
 ## Quiz
 
 - What are the names of these gates?
@@ -147,8 +340,9 @@ pages: 94
 
 ---
 
-<!-- page: 13 -->
+---
 
+<!-- page: 26 -->
 ## Quiz
 
 - What input bit patterns will cause the following circuit to produce output of 1?
@@ -157,8 +351,9 @@ pages: 94
 
 ---
 
-<!-- page: 14 -->
+---
 
+<!-- page: 27 -->
 ## Hexadecimal Notation
 
 - Hexadecimal notation: A shorthand notation for long bit patterns
@@ -168,8 +363,9 @@ pages: 94
 
 ---
 
-<!-- page: 15 -->
+---
 
+<!-- page: 28 -->
 ## The hexadecimal coding system
 
 | Bit pattern | Hexadecimal<br>representation |
@@ -193,8 +389,9 @@ pages: 94
 
 ---
 
-<!-- page: 16 -->
+---
 
+<!-- page: 29 -->
 ## Quiz
 
 - What bit patterns are represented by the following hexadecimal patterns?
@@ -205,14 +402,16 @@ pages: 94
 
 ---
 
-<!-- page: 17 -->
+---
 
+<!-- page: 30 -->
 ![Hình trang 17](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0017_009.jpeg)
 
 ---
 
-<!-- page: 18 -->
+---
 
+<!-- page: 31 -->
 ## Introduction
 
 - We know
@@ -226,8 +425,9 @@ pages: 94
 
 ---
 
-<!-- page: 19 -->
+---
 
+<!-- page: 32 -->
 ## Introduction
 
 - In additional to Internal memory, machines have other storage devices (called external memory)
@@ -240,8 +440,9 @@ pages: 94
 
 ---
 
-<!-- page: 20 -->
+---
 
+<!-- page: 33 -->
 ## Main memory cells
 
 - Cell: A unit of main memory (typically 8 bits which is one **byte**)
@@ -255,8 +456,9 @@ pages: 94
 
 ---
 
-<!-- page: 21 -->
+---
 
+<!-- page: 34 -->
 ## Main memory address
 
 - Address: A “name” that uniquely identifies one cell in the computer’s main memory
@@ -271,8 +473,9 @@ pages: 94
 
 ---
 
-<!-- page: 22 -->
+---
 
+<!-- page: 35 -->
 ## Terminology
 
 - Random Access Memory (RAM)
@@ -282,8 +485,9 @@ pages: 94
 
 ---
 
-<!-- page: 23 -->
+---
 
+<!-- page: 36 -->
 ## Measuring memory capacity
 
 ![Hình trang 23](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0023_012.png)
@@ -312,22 +516,25 @@ pages: 94
 
 ---
 
-<!-- page: 24 -->
+---
 
+<!-- page: 37 -->
 ## Measuring memory capacity
 
 **Capacity** **Value** Byte B 8 bit KiloByte KB 210 B = 1024 Byte MegaByte MB 210 KB = 220 Byte GigaByte GB 210 MB = 230 Byte TeraByte TB 210 GB = 240 Byte Peta PB 210 TB = 250 Byte Exabyte EB 210 PB= 260 Byte
 
 ---
 
-<!-- page: 25 -->
+---
 
+<!-- page: 38 -->
 **REPRESENTING INFORMATION** **AS BIT PATTERNS**
 
 ---
 
-<!-- page: 26 -->
+---
 
+<!-- page: 39 -->
 ## Representing Text
 
 - Each character (letter, punctuation, etc.) is assigned a unique bit pattern
@@ -337,16 +544,18 @@ pages: 94
 
 ---
 
-<!-- page: 27 -->
+---
 
+<!-- page: 40 -->
 ## The message “Hello.” in ASCII
 
 ![Hình trang 27](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0027_014.jpeg)
 
 ---
 
-<!-- page: 28 -->
+---
 
+<!-- page: 41 -->
 ## Storage - Represent
 
 - Storage and processing: bit
@@ -356,8 +565,9 @@ pages: 94
 
 ---
 
-<!-- page: 29 -->
+---
 
+<!-- page: 42 -->
 ## ASCII
 
 - American
@@ -370,8 +580,9 @@ pages: 94
 
 ---
 
-<!-- page: 30 -->
+---
 
+<!-- page: 43 -->
 ## ASCII – Characters
 
 - Printing characters
@@ -387,8 +598,9 @@ pages: 94
 
 ---
 
-<!-- page: 31 -->
+---
 
+<!-- page: 44 -->
 ## ASCII
 
 - ASCII extent: 256 characters.
@@ -398,8 +610,9 @@ pages: 94
 
 ---
 
-<!-- page: 32 -->
+---
 
+<!-- page: 45 -->
 ## Unicode
 
 - Unicode is a computing industry standard for the consistent encoding, representation, and handling of text expressed in most of the world's writing systems.
@@ -407,8 +620,9 @@ pages: 94
 
 ---
 
-<!-- page: 33 -->
+---
 
+<!-- page: 46 -->
 ## Unicode
 
 - There are different in using the Unicode, depending on the storage size of code point
@@ -418,8 +632,9 @@ pages: 94
 
 ---
 
-<!-- page: 34 -->
+---
 
+<!-- page: 47 -->
 ## Unicode and Vietnamese
 
 - Unicode contains Vietnamese code points is at:
@@ -427,8 +642,9 @@ pages: 94
 
 ---
 
-<!-- page: 35 -->
+---
 
+<!-- page: 48 -->
 ## Unicode - Font
 
 - Each Unicode set has different ways to be represented.
@@ -441,8 +657,9 @@ pages: 94
 
 ---
 
-<!-- page: 36 -->
+---
 
+<!-- page: 49 -->
 ## Representing Numeric Values
 
 - Binary notation: uses bits to represent a number in base two
@@ -453,8 +670,9 @@ pages: 94
 
 ---
 
-<!-- page: 37 -->
+---
 
+<!-- page: 50 -->
 ## Representing Images
 
 - Bit map techniques
@@ -469,8 +687,9 @@ pages: 94
 
 ---
 
-<!-- page: 38 -->
+---
 
+<!-- page: 51 -->
 ## Representing Sound
 
 - Sampling techniques: get the amplitude of the sound wave at regular intervals and store the series of values
@@ -488,8 +707,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 39 -->
+---
 
+<!-- page: 52 -->
 ## Quiz
 
 - Suppose a stereo recording of one hour of music is encoded using a sample rate of 44,100 samples per second as discussed.
@@ -497,14 +717,16 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 40 -->
+---
 
+<!-- page: 53 -->
 ![Hình trang 40](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0017_009.jpeg)
 
 ---
 
-<!-- page: 41 -->
+---
 
+<!-- page: 54 -->
 ## Binary system
 
 - The traditional decimal system is based on powers of ten.
@@ -515,8 +737,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 42 -->
+---
 
+<!-- page: 55 -->
 ## Decoding the binary representing
 
 ## 100101
@@ -525,8 +748,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 43 -->
+---
 
+<!-- page: 56 -->
 ![Hình trang 43](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0017_009.jpeg)
 
 ![Hình trang 43](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0043_018.png)
@@ -535,8 +759,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 44 -->
+---
 
+<!-- page: 57 -->
 ## Binary additional facts
 
 - Additional table
@@ -550,8 +775,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 45 -->
+---
 
+<!-- page: 58 -->
 ## Decoding the binary representation
 
 ## (Binary to base 10)
@@ -564,8 +790,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 46 -->
+---
 
+<!-- page: 59 -->
 ## Quiz
 
 - Convert each of the following base 10 representations to its equivalent binary form:
@@ -576,8 +803,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 47 -->
+---
 
+<!-- page: 60 -->
 ## Quiz
 
 - Convert each of the following binary representations to its equivalent base 10 form:
@@ -589,8 +817,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 48 -->
+---
 
+<!-- page: 61 -->
 ## Quiz
 
 - Express the following values in binary notation:
@@ -599,8 +828,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 49 -->
+---
 
+<!-- page: 62 -->
 ## Quiz
 
 - Binary to base 10
@@ -608,14 +838,16 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 50 -->
+---
 
+<!-- page: 63 -->
 ![Hình trang 50](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0017_009.jpeg)
 
 ---
 
-<!-- page: 51 -->
+---
 
+<!-- page: 64 -->
 ## Unsigned Integers
 
 - Representations of quantities are always positive
@@ -628,8 +860,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 52 -->
+---
 
+<!-- page: 65 -->
 ## Signed Integers
 
 - Storing/representing of negative and positive integers
@@ -643,8 +876,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 53 -->
+---
 
+<!-- page: 66 -->
 ## Two’s complement notation
 
 ## systems
@@ -658,8 +892,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 54 -->
+---
 
+<!-- page: 67 -->
 ## One’s and two’s complements
 
 ![Hình trang 54](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0054_023.png)
@@ -680,16 +915,18 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 55 -->
+---
 
+<!-- page: 68 -->
 ## Coding the value -6 in two’s complement notation using 4 bits
 
 ![Hình trang 55](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0055_024.png)
 
 ---
 
-<!-- page: 56 -->
+---
 
+<!-- page: 69 -->
 ## Two’s complement notation
 
 ## systems
@@ -698,8 +935,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 57 -->
+---
 
+<!-- page: 70 -->
 ## Addition problems converted to
 
 ## two’s complement notation
@@ -708,8 +946,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 58 -->
+---
 
+<!-- page: 71 -->
 ## Quiz
 
 - Convert each of the following two’s complement representations to its equivalence base 10 form:
@@ -722,8 +961,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 59 -->
+---
 
+<!-- page: 72 -->
 ## Quiz
 
 - Convert to two’s complement form using patterns of 8 bits:
@@ -736,8 +976,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 60 -->
+---
 
+<!-- page: 73 -->
 ## Quiz
 
 - What are the largest and smallest numbers that can be stored if the machine uses bit patterns of the following lengths?
@@ -747,8 +988,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 61 -->
+---
 
+<!-- page: 74 -->
 ## Min and max of signed integers
 
 | N bits | minimum | maximum |
@@ -760,8 +1002,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 62 -->
+---
 
+<!-- page: 75 -->
 ## Min and max of unsigned integers
 
 | n | Minimum | Maximum |
@@ -773,8 +1016,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 63 -->
+---
 
+<!-- page: 76 -->
 ## Excess
 
 - Another representation of signed integers
@@ -790,8 +1034,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 64 -->
+---
 
+<!-- page: 77 -->
 ## Excess
 
 *Two’s complement* *Excess*
@@ -802,8 +1047,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 65 -->
+---
 
+<!-- page: 78 -->
 ## Excess
 
 *Two’s complement* *Excess*
@@ -814,14 +1060,16 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 66 -->
+---
 
+<!-- page: 79 -->
 ![Hình trang 66](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0017_009.jpeg)
 
 ---
 
-<!-- page: 67 -->
+---
 
+<!-- page: 80 -->
 ## Fractions
 
 - Floating-points:
@@ -833,8 +1081,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 68 -->
+---
 
+<!-- page: 81 -->
 ## Floating points
 
 - Single precision floating point (32 bits)
@@ -846,8 +1095,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 69 -->
+---
 
+<!-- page: 82 -->
 ## Fractions
 
 - Single-precision: 32 bits s exp frac 1 8-bits 23-bits
@@ -856,8 +1106,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 70 -->
+---
 
+<!-- page: 83 -->
 ## IEEE-754 32-bit Single-Precision
 
 ## Floating-Point Numbers
@@ -873,24 +1124,27 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 71 -->
+---
 
+<!-- page: 84 -->
 ## Example 1
 
-  - 0 10000000 110 0000 0000 0000 0000 0000 Sign bit S = **0** ⇒positive number E = **1000 0000**B = **128**D Fraction is 1.**11**B (with an implicit leading 1) = 1 + 1×2^-1 + 1×2^-2 = **1.75**D The number is **+1.75** × **2^(128-127) = +3.5D**
+  - 0 10000000 110 0000 0000 0000 0000 0000 Sign bit S = **0** ⇒ positive number E = **1000 0000**B = **128**D Fraction is 1.**11**B (with an implicit leading 1) = 1 + 1×2^-1 + 1×2^-2 = **1.75**D The number is **+1.75** × **2^(128-127) = +3.5D**
 
 ---
 
-<!-- page: 72 -->
+---
 
+<!-- page: 85 -->
 ## Example 2
 
-    - 1 01111110 100 0000 0000 0000 0000 0000 Sign bit S = **1** ⇒negative number E = **0111 1110**B = **126**D Fraction is 1.**1**B (with an implicit leading 1) = 1 + 2^-1 = **1.5**D The number is **-1.5** × **2^(126-127)=-0.75D**
+    - 1 01111110 100 0000 0000 0000 0000 0000 Sign bit S = **1** ⇒ negative number E = **0111 1110**B = **126**D Fraction is 1.**1**B (with an implicit leading 1) = 1 + 2^-1 = **1.5**D The number is **-1.5** × **2^(126-127)=-0.75D**
 
 ---
 
-<!-- page: 73 -->
+---
 
+<!-- page: 86 -->
 ## IEEE-754 64-bit Double-Precision
 
 ## Floating-Point Numbers
@@ -903,8 +1157,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 74 -->
+---
 
+<!-- page: 87 -->
 ## Min and Max of Floating-Point
 
 ## Numbers
@@ -916,14 +1171,16 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 75 -->
+---
 
+<!-- page: 88 -->
 ### COMMUNICATION ERRORS
 
 ---
 
-<!-- page: 76 -->
+---
 
+<!-- page: 89 -->
 ## Communication error
 
 - Happening when:
@@ -938,8 +1195,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 77 -->
+---
 
+<!-- page: 90 -->
 ## Techniques
 
 - Parity bits (even vs odd)
@@ -948,8 +1206,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 78 -->
+---
 
+<!-- page: 91 -->
 ## Parity bits
 
 - Error detection is based on: odd-number of bits 1 and even-number of bits 1 is found
@@ -959,8 +1218,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 79 -->
+---
 
+<!-- page: 92 -->
 ## Checkbyte
 
 - Set of parity bits
@@ -970,8 +1230,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 80 -->
+---
 
+<!-- page: 93 -->
 ## Error-correcting code
 
 - Hamming distance (of two bit patterns):
@@ -982,16 +1243,18 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 81 -->
+---
 
+<!-- page: 94 -->
 ## Error-correcting code
 
 ![Hình trang 81](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0081_034.jpeg)
 
 ---
 
-<!-- page: 82 -->
+---
 
+<!-- page: 95 -->
 ## Error-correcting code
 
 ![Hình trang 82](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0082_035.png)
@@ -1000,8 +1263,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 83 -->
+---
 
+<!-- page: 96 -->
 ## Quiz
 
 - Using the error-correcting code presented before, decode the following messages:
@@ -1010,22 +1274,25 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 84 -->
+---
 
+<!-- page: 97 -->
 ## Quiz
 
 - Construct a code for the characters A, B, C, D using bit patterns of length five so that the Hamming distance between any two patterns is at least three.
 
 ---
 
-<!-- page: 85 -->
+---
 
+<!-- page: 98 -->
 ![Hình trang 85](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0017_009.jpeg)
 
 ---
 
-<!-- page: 86 -->
+---
 
+<!-- page: 99 -->
 ## Mass Storage
 
 - On-line versus off-line
@@ -1036,30 +1303,34 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 87 -->
+---
 
+<!-- page: 100 -->
 ![Trang 87](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0087_page.jpg)
 
 ---
 
-<!-- page: 88 -->
+---
 
+<!-- page: 101 -->
 ![Hình trang 88](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0017_009.jpeg)
 
 ![Hình trang 88](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0088_037.jpeg)
 
 ---
 
-<!-- page: 89 -->
+---
 
+<!-- page: 102 -->
 ## Magnetic disk storage system
 
 ![Hình trang 89](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0089_038.jpeg)
 
 ---
 
-<!-- page: 90 -->
+---
 
+<!-- page: 103 -->
 ## Magnetic disk storage system
 
 - Seek time
@@ -1071,8 +1342,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 91 -->
+---
 
+<!-- page: 104 -->
 ## Magnetic disk storage system
 
 - Given:
@@ -1089,8 +1361,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 92 -->
+---
 
+<!-- page: 105 -->
 ## Magnetic disk storage system
 
 - Given:
@@ -1107,8 +1380,9 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 93 -->
+---
 
+<!-- page: 106 -->
 ## Magnetic disk storage system
 
 - Given:
@@ -1123,10 +1397,14 @@ Stereo: 32 bits/sample
 
 ---
 
-<!-- page: 94 -->
+---
 
+<!-- page: 107 -->
 ## Magnetic tape storage
 
 ![Hình trang 94](NMCNTT-3-NumeralSystems-and-DataStorage.assets/p0094_039.png)
 
 ---
+
+---
+

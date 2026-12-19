@@ -2,13 +2,12 @@
 title: "NMCNTT 9- Computer Science and Artificial Intelligent"
 source: "[NMCNTT] Slides/NMCNTT 9- Computer Science and Artificial Intelligent.pdf"
 type: pdf
-pages: 68
+pages: 69
 ---
+
 # NMCNTT 9- Computer Science and Artificial Intelligent
 
-
 <!-- page: 1 -->
-
 ![Hình trang 1](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0001_001.png)
 
 ### Computer Science and
@@ -17,8 +16,9 @@ pages: 68
 
 ---
 
-<!-- page: 2 -->
+---
 
+<!-- page: 2 -->
 ## Content
 
   - Intelligence and Machines
@@ -32,8 +32,9 @@ pages: 68
 
 ---
 
-<!-- page: 3 -->
+---
 
+<!-- page: 3 -->
 ## What is AI?
 
   - Artificial intelligence is the field of computer science that seeks to build autonomous machines
@@ -43,16 +44,18 @@ pages: 68
 
 ---
 
-<!-- page: 4 -->
+---
 
+<!-- page: 4 -->
 ## What is AI?
 
 ![Hình trang 4](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0004_002.png)
 
 ---
 
-<!-- page: 5 -->
+---
 
+<!-- page: 5 -->
 ## Intelligent Agents
 
 - Agent: A “device” that responds to stimuli from its environment
@@ -64,8 +67,9 @@ pages: 68
 
 ---
 
-<!-- page: 6 -->
+---
 
+<!-- page: 6 -->
 ## Intelligent Agents
 
   - An agent as an individual machine such as a robot.
@@ -77,8 +81,9 @@ Unmanned aerial vehicle
 
 ---
 
-<!-- page: 7 -->
+---
 
+<!-- page: 7 -->
 ## Levels of Intelligent Behavior
 
 - Reflex: actions are predetermined responses to the input data
@@ -88,8 +93,9 @@ Unmanned aerial vehicle
 
 ---
 
-<!-- page: 8 -->
+---
 
+<!-- page: 8 -->
 ## The eight-puzzle in its solved
 
 ## configuration
@@ -98,16 +104,18 @@ Unmanned aerial vehicle
 
 ---
 
-<!-- page: 9 -->
+---
 
+<!-- page: 9 -->
 ## Our puzzle-solving machine
 
 ![Hình trang 9](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0009_006.png)
 
 ---
 
-<!-- page: 10 -->
+---
 
+<!-- page: 10 -->
 ## Approaches to Research in
 
 ## Artificial Intelligence
@@ -119,8 +127,9 @@ Unmanned aerial vehicle
 
 ---
 
-<!-- page: 11 -->
+---
 
+<!-- page: 11 -->
 ## Turing Test
 
   - Turing test (proposed by Alan Turing in 1950) has served as a benchmark in measuring progress in the field of artificial intelligence.
@@ -131,8 +140,9 @@ https://www.youtube.com/watch?v=3wLqsRLvV-c
 
 ---
 
-<!-- page: 12 -->
+---
 
+<!-- page: 12 -->
 ## Turing Test
 
 - Test setup: Human interrogator communicates with test subject by typewriter.
@@ -142,8 +152,9 @@ https://www.youtube.com/watch?v=3wLqsRLvV-c
 
 ---
 
-<!-- page: 13 -->
+---
 
+<!-- page: 13 -->
 ## Content
 
   - Intelligence and Machines
@@ -157,8 +168,9 @@ https://www.youtube.com/watch?v=3wLqsRLvV-c
 
 ---
 
-<!-- page: 14 -->
+---
 
+<!-- page: 14 -->
 ## Perception
 
   - To respond intelligently to the input from its sensors, an agent must be able to understand that input (perceive).
@@ -169,8 +181,9 @@ https://www.youtube.com/watch?v=3wLqsRLvV-c
 
 ---
 
-<!-- page: 15 -->
+---
 
+<!-- page: 15 -->
 ## Techniques for Understanding
 
 **Images**
@@ -188,8 +201,9 @@ what these characteristics mean)
 
 ---
 
-<!-- page: 16 -->
+---
 
+<!-- page: 16 -->
 ## Language Processing
 
 ![Hình trang 16](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0016_011.jpeg)
@@ -200,16 +214,18 @@ what these characteristics mean)
 
 ---
 
-<!-- page: 17 -->
+---
 
+<!-- page: 17 -->
 ![Hình trang 17](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0017_012.png)
 
 ![Hình trang 17](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0017_013.png)
 
 ---
 
-<!-- page: 18 -->
+---
 
+<!-- page: 18 -->
 ## Content
 
   - Intelligence and Machines
@@ -223,8 +239,9 @@ what these characteristics mean)
 
 ---
 
-<!-- page: 19 -->
+---
 
+<!-- page: 19 -->
 ## Reasoning
 
   - Reasoning is the act of deriving a conclusion from certain premises using a given methodology.
@@ -235,16 +252,24 @@ what these characteristics mean)
 
 ---
 
-<!-- page: 20 -->
+---
 
+<!-- page: 20 -->
 ## Reasoning Example
 
-If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do robins have wings?* To answer this question - some reasoning must go.
+If we know:
+
+*Robins are birds*, and *All birds have wings* Then if we ask:
+
+*Do robins have wings?* To answer this question - some reasoning
+
+must go.
+
+---
 
 ---
 
 <!-- page: 21 -->
-
 ## Uncertainty in Reasoning
 
   - The world is an uncertain place; often the Knowledge is imperfect (Incomplete, Inconsistent, Changing) which causes uncertainty.
@@ -253,8 +278,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 22 -->
+---
 
+<!-- page: 22 -->
 ## Reasoning under uncertainty
 
   - Many reasoning systems provide capabilities for reasoning under uncertainty.
@@ -264,8 +290,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 23 -->
+---
 
+<!-- page: 23 -->
 ## Reasoning Systems
 
   - Production systems
@@ -276,8 +303,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 24 -->
+---
 
+<!-- page: 24 -->
 ## Production Systems
 
 1. Collection of states
@@ -288,8 +316,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 25 -->
+---
 
+<!-- page: 25 -->
 ## Reasoning by Searching
 
 - State Graph: All states and productions
@@ -299,8 +328,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 26 -->
+---
 
+<!-- page: 26 -->
 ## A small portion of the eight-
 
 ## puzzle’s state graph
@@ -309,8 +339,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 27 -->
+---
 
+<!-- page: 27 -->
 ## Deductive reasoning in the context
 
 ## of a production system
@@ -319,24 +350,27 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 28 -->
+---
 
+<!-- page: 28 -->
 ## An unsolved eight-puzzle
 
 ![Hình trang 28](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0028_017.png)
 
 ---
 
-<!-- page: 29 -->
+---
 
+<!-- page: 29 -->
 ## A sample search tree
 
 ![Hình trang 29](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0029_018.png)
 
 ---
 
-<!-- page: 30 -->
+---
 
+<!-- page: 30 -->
 ## Productions stacked for later
 
 ## execution
@@ -345,8 +379,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 31 -->
+---
 
+<!-- page: 31 -->
 ## Heuristic Strategies
 
 - Heuristic: A “rule of thumb” for making decisions
@@ -356,16 +391,18 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 32 -->
+---
 
+<!-- page: 32 -->
 ## An unsolved eight-puzzle
 
 ![Hình trang 32](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0032_020.png)
 
 ---
 
-<!-- page: 33 -->
+---
 
+<!-- page: 33 -->
 ## The beginnings of heuristic
 
 ## search
@@ -374,16 +411,18 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 34 -->
+---
 
+<!-- page: 34 -->
 ## The search tree after two passes
 
 ![Hình trang 34](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0034_022.png)
 
 ---
 
-<!-- page: 35 -->
+---
 
+<!-- page: 35 -->
 ## The search tree after three
 
 ## passes
@@ -392,16 +431,18 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 36 -->
+---
 
+<!-- page: 36 -->
 ![Hình trang 36](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0017_012.png)
 
 ![Hình trang 36](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0036_024.png)
 
 ---
 
-<!-- page: 37 -->
+---
 
+<!-- page: 37 -->
 ## Content
 
   - Intelligence and Machines
@@ -415,8 +456,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 38 -->
+---
 
+<!-- page: 38 -->
 ## Handling Real-World Knowledge
 
 - Representation and storage
@@ -428,8 +470,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 39 -->
+---
 
+<!-- page: 39 -->
 ## Learning
 
 - Imitation
@@ -439,8 +482,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 40 -->
+---
 
+<!-- page: 40 -->
 ## Learning
 
   - Supervised learning
@@ -450,8 +494,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 41 -->
+---
 
+<!-- page: 41 -->
 ## Learning
 
   - Unsupervised Learning
@@ -462,8 +507,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 42 -->
+---
 
+<!-- page: 42 -->
 ## Learning
 
   - Reinforcement learning
@@ -473,8 +519,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 43 -->
+---
 
+<!-- page: 43 -->
 ## Genetic Algorithms
 
   - There are some problems that are too complex to be solved such as:
@@ -485,8 +532,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 44 -->
+---
 
+<!-- page: 44 -->
 ## Genetic Algorithms
 
 - Begins by generating a random pool of trial solutions:
@@ -499,8 +547,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 45 -->
+---
 
+<!-- page: 45 -->
 ## Content
 
   - Intelligence and Machines
@@ -514,8 +563,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 46 -->
+---
 
+<!-- page: 46 -->
 ## Artificial Neural Networks
 
   - Many researchers are turning to approaches that leverage phenomena observed in nature.
@@ -524,8 +574,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 47 -->
+---
 
+<!-- page: 47 -->
 ## Artificial Neural Networks
 
 - Artificial Neuron
@@ -535,8 +586,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 48 -->
+---
 
+<!-- page: 48 -->
 ## A neuron in a living biological
 
 ## system
@@ -545,8 +597,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 49 -->
+---
 
+<!-- page: 49 -->
 ## The activities within a processing
 
 ## unit
@@ -555,8 +608,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 50 -->
+---
 
+<!-- page: 50 -->
 ## A neural network with two
 
 ## different programs
@@ -565,8 +619,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 51 -->
+---
 
+<!-- page: 51 -->
 ## Content
 
   - Intelligence and Machines
@@ -580,8 +635,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 52 -->
+---
 
+<!-- page: 52 -->
 ## Robotics
 
 - Truly autonomous robots require progress in perception and reasoning.
@@ -590,8 +646,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 53 -->
+---
 
+<!-- page: 53 -->
 ## Robotics
 
   - Research dealt not only with how such devices could be maneuvered but also with how knowledge of their location and orientation could be maintained and applied.
@@ -600,8 +657,9 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 54 -->
+---
 
+<!-- page: 54 -->
 ## Evolutionary robotics
 
   - Evolutionary robotics (ER) is a methodology that uses evolutionary computation to develop controllers and/or hardware for autonomous robots.
@@ -610,16 +668,18 @@ If we know: *Robins are birds*, and *All birds have wings* Then if we ask: *Do r
 
 ---
 
-<!-- page: 55 -->
+---
 
+<!-- page: 55 -->
 ## Evolutionary robotics
 
 ![Hình trang 55](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0055_033.jpeg)
 
 ---
 
-<!-- page: 56 -->
+---
 
+<!-- page: 56 -->
 ## Evolutionary robotics
 
 ![Hình trang 56](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0056_034.jpeg)
@@ -632,8 +692,9 @@ Tartan Racing
 
 ---
 
-<!-- page: 57 -->
+---
 
+<!-- page: 57 -->
 ## Content
 
   - Intelligence and Machines
@@ -647,8 +708,9 @@ Tartan Racing
 
 ---
 
-<!-- page: 58 -->
+---
 
+<!-- page: 58 -->
 ## Issues Raised by Artificial
 
 ## Intelligence
@@ -661,8 +723,9 @@ Discuss about:
 
 ---
 
-<!-- page: 59 -->
+---
 
+<!-- page: 59 -->
 ## Content
 
   - Intelligence and Machines
@@ -677,8 +740,9 @@ Discuss about:
 
 ---
 
-<!-- page: 60 -->
+---
 
+<!-- page: 60 -->
 ## Department of Computer Science
 
   - Since 2006
@@ -691,8 +755,9 @@ Discuss about:
 
 ---
 
-<!-- page: 61 -->
+---
 
+<!-- page: 61 -->
 ## CS Educational Objectives
 
   - Provide students with knowledge in soft computing, data mining, biometrics, machine learning and pattern recognition, parallel programming, data hiding and some other field of computer science.
@@ -700,8 +765,9 @@ Discuss about:
 
 ---
 
-<!-- page: 62 -->
+---
 
+<!-- page: 62 -->
 ## Computer Science Sub Majors
 
 ![Hình trang 62](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0062_037.jpeg)
@@ -732,8 +798,9 @@ Graphics
 
 ---
 
-<!-- page: 63 -->
+---
 
+<!-- page: 63 -->
 ## Department of Knowledge
 
 ## Engineering
@@ -754,8 +821,9 @@ Multimodal Machine Learning **63**
 
 ---
 
-<!-- page: 64 -->
+---
 
+<!-- page: 64 -->
 ## Department of Knowledge
 
 ## Engineering
@@ -776,8 +844,9 @@ Scientific Research: On average each year, the department carries out:
 
 ---
 
-<!-- page: 65 -->
+---
 
+<!-- page: 65 -->
 ## Department of Knowledge
 
 ## Engineering
@@ -790,8 +859,9 @@ Head of Department:
 
 ---
 
-<!-- page: 66 -->
+---
 
+<!-- page: 66 -->
 ## Department of Knowledge
 
 ## Engineering
@@ -806,8 +876,9 @@ Head of Department:
 
 ---
 
-<!-- page: 67 -->
+---
 
+<!-- page: 67 -->
 ## Knowledge Engineering
 
 ## Sub Majors
@@ -838,10 +909,23 @@ Security
 
 ---
 
-<!-- page: 68 -->
+---
 
+<!-- page: 68 -->
 ![Hình trang 68](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0017_012.png)
 
 ![Hình trang 68](NMCNTT-9-Computer-Science-and-Artificial-Intelligent.assets/p0068_047.jpeg)
 
 ---
+
+---
+
+<!-- page: 69 -->
+![Hình trang 63](Slides-Computer-Science-and-Artificial-Intelligent.assets/p0017_012.jpeg)
+
+![Hình trang 63](Slides-Computer-Science-and-Artificial-Intelligent.assets/p0063_037.jpeg)
+
+---
+
+---
+

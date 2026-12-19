@@ -4,19 +4,21 @@ source: "[NMCNTT] Slides/NMCNTT 6-Software-Engineering.pdf"
 type: pdf
 pages: 41
 ---
+
 # NMCNTT 6-Software-Engineering
 
-
 <!-- page: 1 -->
+![Hình trang 1](Slides-Software-Engineering.assets/p0001_001.jpeg)
 
-![Hình trang 1](NMCNTT-6-Software-Engineering.assets/p0001_001.png)
+### CTT010
 
 ### Software engineering
 
 ---
 
-<!-- page: 2 -->
+---
 
+<!-- page: 2 -->
 ## Content
 
   - The Software Engineering Discipline
@@ -30,8 +32,9 @@ pages: 41
 
 ---
 
-<!-- page: 3 -->
+---
 
+<!-- page: 3 -->
 **The Software Engineering Discipline**
 
   - Distinct from other engineering fields
@@ -44,8 +47,9 @@ pages: 41
 
 ---
 
-<!-- page: 4 -->
+---
 
+<!-- page: 4 -->
 ## Computer Aided Software
 
 ## Engineering (CASE) tools
@@ -59,16 +63,18 @@ pages: 41
 
 ---
 
-<!-- page: 5 -->
+---
 
+<!-- page: 5 -->
 ## The software life cycle
 
 ![Hình trang 5](NMCNTT-6-Software-Engineering.assets/p0005_002.png)
 
 ---
 
-<!-- page: 6 -->
+---
 
+<!-- page: 6 -->
 ## The development phase of the
 
 ## software life cycle
@@ -77,8 +83,9 @@ pages: 41
 
 ---
 
-<!-- page: 7 -->
+---
 
+<!-- page: 7 -->
 ## Analysis Stage
 
     - Requirements
@@ -89,8 +96,9 @@ pages: 41
 
 ---
 
-<!-- page: 8 -->
+---
 
+<!-- page: 8 -->
 ## Design Stage
 
     - Methodologies and tools
@@ -98,8 +106,9 @@ pages: 41
 
 ---
 
-<!-- page: 9 -->
+---
 
+<!-- page: 9 -->
 ## Implementation Stage
 
     - Create system from design
@@ -110,8 +119,9 @@ pages: 41
 
 ---
 
-<!-- page: 10 -->
+---
 
+<!-- page: 10 -->
 ## Testing Stage
 
     - Validation testing
@@ -121,8 +131,9 @@ pages: 41
 
 ---
 
-<!-- page: 11 -->
+---
 
+<!-- page: 11 -->
 ## Software Engineering
 
 ## Methodologies
@@ -135,8 +146,9 @@ pages: 41
 
 ---
 
-<!-- page: 12 -->
+---
 
+<!-- page: 12 -->
 ## Modularity
 
     - Functions
@@ -150,16 +162,18 @@ pages: 41
 
 ---
 
-<!-- page: 13 -->
+---
 
+<!-- page: 13 -->
 ## A simple structure chart
 
 ![Hình trang 13](NMCNTT-6-Software-Engineering.assets/p0013_004.png)
 
 ---
 
-<!-- page: 14 -->
+---
 
+<!-- page: 14 -->
 ## The structure of PlayerClass
 
 ## and its instances
@@ -168,8 +182,9 @@ pages: 41
 
 ---
 
-<!-- page: 15 -->
+---
 
+<!-- page: 15 -->
 ## The interaction between objects
 
 ## resulting from PlayerA’s serve
@@ -178,8 +193,9 @@ pages: 41
 
 ---
 
-<!-- page: 16 -->
+---
 
+<!-- page: 16 -->
 ## A structure chart including data
 
 ## coupling
@@ -188,8 +204,9 @@ pages: 41
 
 ---
 
-<!-- page: 17 -->
+---
 
+<!-- page: 17 -->
 ## Coupling versus Cohesion
 
     - Coupling
@@ -201,8 +218,9 @@ pages: 41
 
 ---
 
-<!-- page: 18 -->
+---
 
+<!-- page: 18 -->
 ## Logical and functional cohesion
 
 ## within an object
@@ -211,8 +229,9 @@ pages: 41
 
 ---
 
-<!-- page: 19 -->
+---
 
+<!-- page: 19 -->
 ## Tools of the Trade
 
     - Data Flow Diagram
@@ -224,32 +243,36 @@ pages: 41
 
 ---
 
-<!-- page: 20 -->
+---
 
+<!-- page: 20 -->
 ## A simple dataflow diagram
 
 ![Hình trang 20](NMCNTT-6-Software-Engineering.assets/p0020_009.png)
 
 ---
 
-<!-- page: 21 -->
+---
 
+<!-- page: 21 -->
 ## A simple use case diagram
 
 ![Hình trang 21](NMCNTT-6-Software-Engineering.assets/p0021_010.png)
 
 ---
 
-<!-- page: 22 -->
+---
 
+<!-- page: 22 -->
 ## A simple class diagram
 
 ![Hình trang 22](NMCNTT-6-Software-Engineering.assets/p0022_011.png)
 
 ---
 
-<!-- page: 23 -->
+---
 
+<!-- page: 23 -->
 ## Unified Modeling Language
 
     - Use Case Diagram
@@ -259,8 +282,9 @@ pages: 41
 
 ---
 
-<!-- page: 24 -->
+---
 
+<!-- page: 24 -->
 ## Relationships between entities of
 
 ## types X and Y
@@ -269,8 +293,9 @@ pages: 41
 
 ---
 
-<!-- page: 25 -->
+---
 
+<!-- page: 25 -->
 ## A class diagram depicting
 
 ## generalizations
@@ -279,8 +304,9 @@ pages: 41
 
 ---
 
-<!-- page: 26 -->
+---
 
+<!-- page: 26 -->
 ## A sequence diagram depicting a
 
 ## generic volley
@@ -289,8 +315,9 @@ pages: 41
 
 ---
 
-<!-- page: 27 -->
+---
 
+<!-- page: 27 -->
 ## Structured Walkthoughs
 
     - “Theatrical” experiment
@@ -298,8 +325,9 @@ pages: 41
 
 ---
 
-<!-- page: 28 -->
+---
 
+<!-- page: 28 -->
 ## Design Patterns
 
     - Well designed “templates” for solving recurring problems
@@ -310,8 +338,9 @@ pages: 41
 
 ---
 
-<!-- page: 29 -->
+---
 
+<!-- page: 29 -->
 ## Software Testing Strategies
 
     - Glass-box testing
@@ -324,8 +353,9 @@ pages: 41
 
 ---
 
-<!-- page: 30 -->
+---
 
+<!-- page: 30 -->
 ## Documentation
 
     - User Documentation
@@ -339,8 +369,9 @@ pages: 41
 
 ---
 
-<!-- page: 31 -->
+---
 
+<!-- page: 31 -->
 ## Software Ownership
 
     - Copyright
@@ -352,8 +383,9 @@ pages: 41
 
 ---
 
-<!-- page: 32 -->
+---
 
+<!-- page: 32 -->
 ## Software Ownership (continued)
 
     - Software License
@@ -364,8 +396,9 @@ pages: 41
 
 ---
 
-<!-- page: 33 -->
+---
 
+<!-- page: 33 -->
 ## Department of Software Engineering
 
   - Room: I82
@@ -378,16 +411,20 @@ pages: 41
 
 ---
 
-<!-- page: 34 -->
+---
 
-![Hình trang 34](NMCNTT-6-Software-Engineering.assets/p0034_015.jpeg)
+<!-- page: 34 -->
+![Hình trang 34](Slides-Software-Engineering.assets/p0034_015.png)
+
+![Hình trang 34](Slides-Software-Engineering.assets/p0034_016.jpeg)
 
 ## Bộ Môn CNPM
 
 ---
 
-<!-- page: 35 -->
+---
 
+<!-- page: 35 -->
 ## Educational objectives
 
   - Ability to analyze requirements, design, test and deploy software systems
@@ -398,88 +435,384 @@ pages: 41
 
 ---
 
-<!-- page: 36 -->
+---
 
+<!-- page: 36 -->
 ## Required courses of SE major
 
   - Students accumulate at least 5 courses
 
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_017.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_018.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_019.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_020.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_021.png)
+
 **Nhập môn công nghệ**
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_022.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_023.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_024.png)
 
 **phần mềm**
 
-Phân tích và quản lý yêu cầu phần mềm Quản lý dự án phần mềm
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_025.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_026.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_027.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_028.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_029.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_030.png)
+
+Phân tích và quản lý yêu
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_031.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_032.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_033.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_034.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_035.png)
+
+Quản lý dự án phần mềm
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_036.png)
+
+cầu phần mềm
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_037.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_038.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_039.png)
 
 Phân tích và thiết kế phần
 
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_040.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_041.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_042.png)
+
 Lập trình Windows mềm
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_043.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_044.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_045.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_046.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_047.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_048.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_049.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_050.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_051.png)
 
 Phát triển ứng dụng Web
 
 Kiểm chứng phần mềm
 
-Phát triển game Phát triển phần mềm cho thiết bị di động
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_052.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_053.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_054.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_055.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_056.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_057.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_058.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_059.png)
+
+Phát triển phần mềm cho
+
+Phát triển game
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_060.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_061.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_062.png)
+
+![Hình trang 36](Slides-Software-Engineering.assets/p0036_063.png)
+
+thiết bị di động
+
+---
 
 ---
 
 <!-- page: 37 -->
-
 ## Optional courses
 
   - Students accumulate at least 5 courses,
 
 ### which contain at least 2 courses (8 credits) of SE department
 
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_064.png)
+
 Các chủ đề nâng cao trong
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_065.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0036_024.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_066.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_067.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_068.png)
 
 Thiết kế giao diện
 
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_069.png)
+
 CNPM
 
-Mô hình hóa phần mềm Mẫu thiết kế HĐT và ứng dụng
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_070.png)
 
-![Hình trang 37](NMCNTT-6-Software-Engineering.assets/p0037_016.png)
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_071.png)
 
-Kiến tập nghề nghiệp (3 tín
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_072.png)
 
-Kiến trúc phần mềm chỉ)
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_073.png)
 
-![Hình trang 37](NMCNTT-6-Software-Engineering.assets/p0037_017.png)
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_074.png)
+
+Mô hình hóa
+
+Mẫu thiết kế HĐT và ứng
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_075.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_076.png)
+
+phần mềm dụng
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_077.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_078.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_079.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_080.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_081.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_082.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_083.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_084.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_085.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_086.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_087.png)
+
+Kiến tập nghề nghiệp
+
+(3 tín
+
+Kiến trúc phần mềm
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_088.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_089.png)
+
+chỉ
+
+)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_090.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_091.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0036_018.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_092.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_093.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_094.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_095.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_096.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_097.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_098.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_099.png)
+
+![Hình trang 37](Slides-Software-Engineering.assets/p0037_100.png)
 
 Thanh tra mã nguồn
 
-Khởi nghiệp (2 tín chỉ)
+Khởi nghiệp
+
+(2 tín chỉ
+
+)
+
+---
 
 ---
 
 <!-- page: 38 -->
-
 ## Optional courses (cont.)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_101.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0036_024.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_102.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_103.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_104.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0036_018.png)
 
 Các công nghệ mới
 
-Đặc tả hình thức trong phát triển PM
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_105.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_106.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_107.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_108.png)
+
+Đặc tả hình thức
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_109.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_110.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_111.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_112.png)
+
+trong phát triển PM
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_113.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_114.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_115.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_116.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_117.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_118.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_119.png)
 
 Lập trình hướng đối
 
-Công nghệ **XML** tượng nâng cao và ứng dụng
+Công nghệ **XML**
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_120.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_121.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_122.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_123.png)
+
+tượng nâng cao và ứng dụng
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_124.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_125.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_126.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_127.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_128.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_129.png)
 
 Lập trình ứng dụng **Java**
 
-Công nghệ **Java** cho hệ thống **phân tán**
+Công nghệ **Java** cho
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_130.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_131.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_132.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_133.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_134.png)
+
+hệ thống **phân tán**
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_135.png)
 
 Phát triển phần mềm
 
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_136.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_137.png)
+
 **nguồn mở**
 
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_138.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_139.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_140.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_141.png)
+
 Phát triển phần mềm cho **hệ thống nhúng**
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_142.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_143.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_144.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_145.png)
+
+![Hình trang 38](Slides-Software-Engineering.assets/p0038_146.png)
 
 Đồ án công nghệ PM
 
 ---
 
-<!-- page: 39 -->
+---
 
+<!-- page: 39 -->
 # Correlation of courses and SE
 
 Analyze
@@ -526,8 +859,9 @@ Các chủ đề nâng cao trong CNPM
 
 ---
 
-<!-- page: 40 -->
+---
 
+<!-- page: 40 -->
 # Career orientation
 
 Analyze
@@ -557,10 +891,14 @@ Test
 
 ---
 
-<!-- page: 41 -->
+---
 
+<!-- page: 41 -->
 ![Hình trang 41](NMCNTT-6-Software-Engineering.assets/p0041_018.png)
 
 ![Hình trang 41](NMCNTT-6-Software-Engineering.assets/p0041_019.jpeg)
 
 ---
+
+---
+
