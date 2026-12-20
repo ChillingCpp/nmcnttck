@@ -21,11 +21,11 @@ Ngày 18 tháng 12 năm 2025
 
 A. Kỹ thuật viên và kiểm tra viên
 
-B. Trưởng dựán, kỹ thuật viên
+B. Trưởng dự án, kỹ thuật viên
 
 C. Thiết kế viên, kỹ thuật viên
 
-D. Trưởng dựán, phân tích viên
+D. Trưởng dự án, phân tích viên
 
 2. Người chịu trách nhiệm chính trong việc thành công hay thất bại của một quy trình phát triển phần mềm là:
 
@@ -35,7 +35,7 @@ B. Thiết kế viên
 
 C. Đội ngũ phát triển phần mềm
 
-D. Trưởng dựán
+D. Trưởng dự án
 
 3. Theo lý thuyết, làm thế nào để biết một thuật toán có thể giải được bằng máy tính hay không?
 
@@ -45,7 +45,7 @@ B. Dùng mô hình máy Turing
 
 C. Dùng lý thuyết trò chơi
 
-D. Dùng bộ dữ liệu thửnghiệm và tính tay
+D. Dùng bộ dữ liệu thử nghiệm và tính tay
 
 4. Trong các chức danh sau, chức danh nào có vị trí cao nhất?
 
@@ -97,11 +97,11 @@ D. DVD
 
 A. Thiết bị nhập/xuất, bộ vi xử lý, bộ nhớ trong/ngoài
 
-B. Bộ vi xử lý, bàn phím/chuột, màn hình và ổcứng
+B. Bộ vi xử lý, bàn phím/chuột, màn hình và ổ cứng
 
-C. Scanner/webcam/chuột, màn hình/máy chiếu/máy in, CPU, RAM, ổcứng/thẻ nhớ/CD
+C. Scanner/webcam/chuột, màn hình/máy chiếu/máy in, CPU, RAM, ổ cứng/thẻ nhớ/CD
 
-D. CPU, bàn phím, màn hình, ổcứng và RAM
+D. CPU, bàn phím, màn hình, ổ cứng và RAM
 
 9. Theo kiến trúc máy tính hiện đại, máy ATM có phải là máy tính không?
 
@@ -365,19 +365,31 @@ D. XOR
 
 35. Trong biểu diễn số có ký hiệu NaN, ký hiệu này xuất hiện khi:
 
-a. Thực hiện phép toán cộng 2 số integer bị tràn số b. Thực hiện phép toán cộng 2 số floating point bị tràn số c. Đây là ký hiệu cho số 0 trong số floating point d. Thực hiện phép chia cho số 0
+A. Thực hiện phép toán cộng 2 số integer bị tràn số 
+B. Thực hiện phép toán cộng 2 số floating point bị tràn số 
+C. Đây là ký hiệu cho số 0 trong số floating point 
+D. Thực hiện phép chia cho số 0
 
 36. Nói đến trí tuệ nhân tạo là nói đến việc cung cấp các giải pháp giúp cho máy tính có khả năng tính toán thông minh, trong số các công việc sau, công việc nào máy tính chưa thể thực hiện được:
 
-a. Giao tiếp qua giọng nói với người b. Số hóa dữ liệu c. Đọc hiểu các đối tượng có trong hình ảnh d. Sáng tạo ra ngành nghiên cứu mới mà trước giờ chưa bao giờ có
+A. Giao tiếp qua giọng nói với người 
+B. Số hóa dữ liệu 
+C. Đọc hiểu các đối tượng có trong hình ảnh 
+D. Sáng tạo ra ngành nghiên cứu mới mà trước giờ chưa bao giờ có
 
 37. Cuộc cách mạng công nghiệp 4.0 chú trọng đến những lĩnh vực nào hiện nay:
 
-a. Trí tuệ nhân tạo b. Dữ liệu lớn c. IoT d. Tất cả đều đúng
+A. Trí tuệ nhân tạo 
+B. Dữ liệu lớn 
+C. IoT 
+D. Tất cả đều đúng
 
 38. ChatGPT là tên một phần mềm thuộc lĩnh vực:
 
-a. Trí tuệ nhân tạo b. Hệ thống thông tin c. IoT d. Kỹ thuật phần mềm
+A. Trí tuệ nhân tạo 
+B. Hệ thống thông tin
+C. IoT 
+D. Kỹ thuật phần mềm
 
 7
 
@@ -415,7 +427,7 @@ C. Gottfried Leibritz
 
 D. John Von Neuman
 
-42. Năm 1945, ai là người đưa ra nguyên lý chương trình được lưu trữ trong máy và sự gi án đoạn quá trình tuần tự?
+42. Năm 1945, ai là người đưa ra nguyên lý chương trình được lưu trữ trong máy và sự gián đoạn quá trình tuần tự?
 
 A. Thomas Edison
 
@@ -527,7 +539,7 @@ C. Mini Computer
 
 D. Micro Computer
 
-52.... là bộ phận chỉ huy các hoạt động của máy tính, được xem là bộ não của máy tính.
+52. ... là bộ phận chỉ huy các hoạt động của máy tính, được xem là bộ não của máy tính.
 
 A. CPU
 
@@ -753,7 +765,7 @@ B. Phần mềm hệ thống
 
 C. Phần mềm kết nối
 
-D. Phần mềm gỡrối
+D. Phần mềm gỡ rối
 
 73. Microsoft Visual Studio thuộc loại phần mềm gì?
 
@@ -953,7 +965,7 @@ C. Switch
 
 D. Router
 
-91. Các dịch vụ quay số tương tự(Dial-up) sử dụng thiết bị nào để chuyển đổi tín hiệu?
+91. Các dịch vụ quay số tương tự (Dial-up) sử dụng thiết bị nào để chuyển đổi tín hiệu?
 
 A. Modem
 
@@ -1091,7 +1103,7 @@ A. Phần mềm tăng tốc download
 
 B. Phần mềm gián điệp, ăn trộm thông tin
 
-C. Phần mềm tạo ổCD ảo
+C. Phần mềm tạo ổ CD ảo
 
 D. Phần mềm học tiếng Anh
 
@@ -1261,7 +1273,7 @@ C. Bob Frankston
 
 D. A và C
 
-119. Địa chỉ$A$1 là:
+119. Địa chỉ $A$1 là:
 
 A. Địa chỉ tuyệt đối
 
@@ -1277,7 +1289,7 @@ C. Địa chỉ hỗn hợp
 
 D. Tất cả đều sai
 
-120. Địa chỉ$A$S1 là:
+120. Địa chỉ $A$S1 là:
 
 A. Địa chỉ tuyệt đối
 
@@ -1385,7 +1397,7 @@ D. Bằng cấp
 
 130. Trong kỹ nghệ máy tính, người tìm hiểu và làm rõ yêu cầu hệ thống là:
 
-A. Trưởng dựán
+A. Trưởng dự án
 
 B. Phân tích viên
 
@@ -1395,7 +1407,7 @@ D. Kiểm tra viên
 
 131. Trong kỹ nghệ máy tính, người quản lý và chịu trách nhiệm thành bại dự án:
 
-A. Trưởng dựán
+A. Trưởng dự án
 
 B. Phân tích viên
 
@@ -1441,7 +1453,7 @@ D. Kiến trúc sư/kỹ sư mạng
 
 135. Thiết kế, lập trình, bảo trì và phát triển ứng dụng web là công việc của:
 
-A. Phát triển ứng dụng web và quản trị web si te
+A. Phát triển ứng dụng web và quản trị website
 
 B. Kiến trúc sư/kỹ sư mạng
 
@@ -1475,7 +1487,7 @@ D. 7/2001
 
 <!-- page: 24 -->
 
-138. Việc bẻkhóa phần mềm để dùng mà không mua bản quyền là:
+138. Việc bẻ khóa phần mềm để dùng mà không mua bản quyền là:
 
 A. Vi phạm luật sở hữu trí tuệ
 
@@ -1593,19 +1605,19 @@ D. Tìm giá trị nhỏ nhất
 
 149. Trong Excel, hàm COUNT dùng để:
 
-A. Đếm sốô có dữ liệu số
+A. Đếm số ô có dữ liệu số
 
-B. Đếm sốô trống
+B. Đếm số ô trống
 
-C. Đếm sốô chứa chuỗi
+C. Đếm số ô chứa chuỗi
 
 D. Đếm tất cả các ô
 
 150. Trong Excel, hàm COUNTA dùng để:
 
-A. Đếm sốô có dữ liệu số
+A. Đếm số ô có dữ liệu số
 
-B. Đếm sốô trống
+B. Đếm số ô trống
 
 25
 
@@ -1613,19 +1625,19 @@ B. Đếm sốô trống
 
 <!-- page: 26 -->
 
-C. Đếm sốô không trống
+C. Đếm số ô không trống
 
-D. Đếm sốô chứa lỗi
+D. Đếm số ô chứa lỗi
 
 151. Trong Excel, hàm COUNTBLANK dùng để:
 
-A. Đếm sốô trống
+A. Đếm số ô trống
 
-B. Đếm sốô có dữ liệu số
+B. Đếm số ô có dữ liệu số
 
-C. Đếm sốô chứa chuỗi
+C. Đếm số ô chứa chuỗi
 
-D. Đếm sốô chứa lỗi
+D. Đếm số ô chứa lỗi
 
 152. Trong Excel, hàm NOW trả về:
 
@@ -1719,7 +1731,7 @@ A. Đếm số ký tự trong chuỗi
 
 B. Đếm số từ trong chuỗi
 
-C. Đếm sốô trong vùng
+C. Đếm số ô trong vùng
 
 D. Đếm số ký tự đặc biệt
 
@@ -1899,13 +1911,13 @@ B. Tìm giá trị lớn thứk
 
 C. Tìm giá trị nhỏ nhất
 
-D. Tìm giá trịnhỏthứk
+D. Tìm giá trị nhỏ thứ k
 
 177. Trong Excel, hàm SMALL dùng để:
 
 A. Tìm giá trị nhỏ nhất
 
-B. Tìm giá trịnhỏthứk
+B. Tìm giá trị nhỏ thứ k
 
 C. Tìm giá trị lớn nhất
 
@@ -1953,7 +1965,7 @@ D. Tìm giá trị lớn nhất theo điều kiện
 
 182. Trong Excel, hàm COUNTIF dùng để:
 
-A. Đếm sốô theo điều kiện
+A. Đếm số ô theo điều kiện
 
 B. Tính tổng theo điều kiện
 
@@ -1965,13 +1977,13 @@ B. Tính tổng theo điều kiện
 
 C. Tính trung bình theo điều kiện
 
-D. Đếm sốô trống
+D. Đếm số ô trống
 
 183. Trong Excel, hàm SUMIF dùng để:
 
 A. Tính tổng theo điều kiện
 
-B. Đếm sốô theo điều kiện
+B. Đếm số ô theo điều kiện
 
 C. Tính trung bình theo điều kiện
 
@@ -1983,7 +1995,7 @@ A. Tính trung bình theo điều kiện
 
 B. Tính tổng theo điều kiện
 
-C. Đếm sốô theo điều kiện
+C. Đếm số ô theo điều kiện
 
 D. Tìm giá trị nhỏ nhất theo điều kiện
 
@@ -2400,7 +2412,7 @@ D. Kiểm tra ô có trống hay không
 6. Một nhóm nghiên cứu AI công khai tập dữ liệu huấn luyện của họ, bao gồm các hình ảnh được tìm thấy trên mạng. Một trong số các hình ảnh này là **tác phẩm nhiếp ảnh có bản quyền** của Nhiếp ảnh gia B. Nhiếp ảnh gia B cho rằng việc sử dụng tác phẩm của mình để huấn luyện model (tạo ra sản phẩm thương mại) là gây **thiệt hại một cách bất hợp lý** **đến lợi ích hợp pháp** của mình (tham khảo Điều 25.2). **Phân tích:** Ranh giới nào phân biệt giữa việc thu thập tranh ảnh, tác phẩm nghệ thuật cho mục đích *nghiên cứu khoa học* (ngoại lệ) và việc thu thập để *khai thác bình thường* tác phẩm (bị cấm) theo Luật SHTT?.
 7. Công ty Y thường xuyên phát hành các bản cập nhật hệ điều hành, khiến các thiết bị phần cứng đời cũ hơn của người dùng bị giảm hiệu năng và không thể chạy hiệu quả. **Phân tích:** Liệu Công ty Y có trách nhiệm đạo đức trong việc đảm bảo *khả năng sử dụng* của các sản phẩm cũ không, hay lợi ích của việc *tiến bộ công nghệ* có biện minh cho hành vi này?
 8. Kỹ sư C được yêu cầu chỉnh sửa một module trong hệ thống. Module này có *logical cohesion* thấp và *intermodule coupling* cao do sử dụng *global data*. **Phân tích:** Kỹ sư C nên ưu tiên sửa *bug* ngay lập tức để đáp ứng thời hạn, hay nên dành thêm thời gian để tái cấu trúc module (tăng *cohesion*, giảm *coupling*) nhằm giảm thiểu chi phí và rủi ro bảo trì trong giai đoạn *maintenance* sau này?, 9. Kỹ sư R xây dựng mô hình (*model*) 3D cho một trò chơi mô phỏng. Để tối ưu hóa *tốc độrendering*, anh ta cố tình **bỏ qua** các chi tiết vật lý nhỏ, tạo ra một *mô hình trừu tượng* đơn giản hơn. **Biện luận:** Liệu việc trừu tượng hóa này có được coi là chấp nhận được về mặt đạo đức kỹ thuật không, khi mục tiêu là *hiệu quả* chứ không phải *tính đúng đắn* (*correctness*) tuyệt đối của vật lý?„
-10. Công ty Z phát hành một ứng dụng phức tạp sau khi chỉ thực hiện *blackbox testing* và *beta testing* trên phạm vi rộng. Về mặt lý thuyết, họ biết rằng việc này không đảm bảo *tính đúng đắn tuyệt đối* (*correctness*) của chương trình. **Phân tích** về *trách nhiệm* của công ty Z nếu một *lỗi logic* (semantic error) sau đó gây thiệt hại tài chính lớn cho người dùng, và liệu việc thiếu *thửnghiệm chuyên sâu* (*glass-box testing*) có bị coi là thiếu *sự cẩn trọng cần thiết* (*due diligence*) không?„
+10. Công ty Z phát hành một ứng dụng phức tạp sau khi chỉ thực hiện *blackbox testing* và *beta testing* trên phạm vi rộng. Về mặt lý thuyết, họ biết rằng việc này không đảm bảo *tính đúng đắn tuyệt đối* (*correctness*) của chương trình. **Phân tích** về *trách nhiệm* của công ty Z nếu một *lỗi logic* (semantic error) sau đó gây thiệt hại tài chính lớn cho người dùng, và liệu việc thiếu *thử nghiệm chuyên sâu* (*glass-box testing*) có bị coi là thiếu *sự cẩn trọng cần thiết* (*due diligence*) không?„
 11. Kỹ sư A mua một *chương trình máy tính* có bản quyền. A tạo một bản *sao chép dự phòng* để thay thế khi bản gốc bị hỏng. Sau đó, A cho đồng nghiệp B mượn bản sao dự phòng đó đểB dùng thử. **Phân tích** liệu hành vi *tạo bản sao dự phòng* có xâm phạm quyền tác giả không? Liệu hành vi *chuyển giao* bản sao dự phòng cho người khác có vi phạm quy định cấm chuyển giao (tham khảo Điều 22, 2503 SHTT) không?, 12. Công ty Z phát triển một *thuật toán phân luồng dữ liệu* (bí mật kinh doanh) được bảo mật nghiêm ngặt. Cá nhân H tại Công ty Z đã bị Công ty W (đối thủ) mua chuộc để *bộc lộ bí mật kinh doanh* này. Công ty
 
 38

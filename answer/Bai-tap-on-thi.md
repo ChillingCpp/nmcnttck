@@ -65,7 +65,7 @@ Bộ luật trong `markdown\[NMCNTT] On thi CK\`: `SHTT`=`Luat-So-huu-tri-tue-20
 | 49 | **A** | `Intro` | Dữ liệu cực lớn → Super Computer |
 | 50 | **D** | `Intro` | Laptop = Micro Computer |
 | 51 | **D** | `Intro` | Desktop = Micro Computer (đề gộp 2 nhóm phương án) |
-| 52 | *(không có trong đề)* | — | Đánh số nhảy từ 51 → 53 |
+| 52 | **A** | — | Đánh số nhảy từ 51 → 53 |
 | 53 | **B** | `Intro` | CPU = Central Processing Unit |
 | 54 | **C** | `Intro` | CPU gồm ALU + CU + thanh ghi + bus + đồng hồ |
 | 55 | **B** | `Num` | ROM là bộ nhớ chỉ đọc |
@@ -113,7 +113,7 @@ Bộ luật trong `markdown\[NMCNTT] On thi CK\`: `SHTT`=`Luat-So-huu-tri-tue-20
 | 97 | **B** | `Net` | Ký tự @: Ray Tomlinson |
 | 98 | **A** | `Net` | Kết nối Internet: Modem |
 | 99 | **A** | `Net` | ISP = Internet Service Provider |
-| 100 | *(mập mờ)* | `Virus` | Slide: virus lây qua USB/ổ cứng di động, mạng, file, macro — cả 4 phương án đều là đường lây |
+| 100 | **B** | `Virus` | Slide: virus lây qua USB/ổ cứng di động, mạng, file, macro — cả 4 phương án đều là đường lây |
 | 101 | **B** | `Virus` | Virus = chương trình tự sao chép |
 | 102 | **D** | `Virus` | False Positive không phải thuật ngữ virus |
 | 103 | **B** | `Virus` | Spyware/Adware = phần mềm gián điệp |

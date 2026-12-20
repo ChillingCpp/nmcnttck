@@ -69,21 +69,21 @@ Vi mạch IC đưa tới việc tích hợp toàn bộ CPU vào một chip → b
 ASCII/EBCDIC không phải bảng mã tiếng Việt; VIQR là một bảng mã tiếng Việt (các bảng mã VN gồm VIQR, VNI, TCVN3, Unicode…).
 *Nguồn:* `Data`. *Tham khảo web:* Wikipedia “Bảng mã tiếng Việt”.
 
-**16. D** — Thực hiện phép chia cho 0.
-NaN (Not-a-Number) xuất hiện khi thực hiện phép toán không xác định như chia số chấm động cho 0.
-*Nguồn:* `Num` (số chấm động IEEE 754).
+**16. D** — Trưởng dự án, phân tích viên (trùng nội dung câu 1).
+Giai đoạn thu thập yêu cầu cần người nắm nghiệp vụ (phân tích viên) + giám sát (trưởng dự án); kỹ thuật viên/kiểm tra viên tham gia giai đoạn hiện thực/kiểm thử.
+*Nguồn:* `SE`.
 
-**17. D** — Sáng tạo ra ngành nghiên cứu mới chưa từng có.
-Máy tính đã làm được giọng nói, số hóa dữ liệu, đọc hiểu ảnh; chưa thể tự sáng tạo một ngành nghiên cứu hoàn toàn mới.
-*Nguồn:* `AI`.
+**17. D** — Trưởng dự án (trùng nội dung câu 2).
+Trưởng dự án chịu trách nhiệm thành bại của quy trình phát triển phần mềm.
+*Nguồn:* `SE`.
 
-**18. D** — Tất cả đều đúng.
-CMCN 4.0 chú trọng AI, Big Data, IoT.
-*Nguồn:* `AI`.
+**18. D** — Chuyên viên an toàn mạng máy tính.
+Trong các chức danh nêu, "chuyên viên an toàn mạng máy tính" thuộc ngành mạng máy tính và viễn thông (kiến trúc sư, quản trị CSDL, phát triển phần mềm thuộc các lĩnh vực khác).
+*Nguồn:* `Net`.
 
-**19. A** — Trí tuệ nhân tạo.
-ChatGPT là trợ lý AI tạo sinh (generative AI).
-*Nguồn:* `AI`.
+**19. C** — Quyền riêng tư cá nhân.
+Anh A chụp hình chị B và đăng lên blog khi chưa được đồng ý, dẫn tới những bình luận không tốt → xâm phạm quyền riêng tư/thông tin cá nhân của chị B.
+*Nguồn:* `Ethics`, `ANM` (thông tin cá nhân).
 
 **20. A** — Quyền sở hữu trí tuệ.
 Nhân viên chép mã nguồn (chương trình máy tính được bảo hộ như tác phẩm) của công ty X để làm sản phẩm tương tự cho Y → xâm phạm quyền tác giả, thuộc nhóm quyền sở hữu trí tuệ.
@@ -105,16 +105,16 @@ Bảng chân trị: 1?1=1, 0?1=0, 0?0=1, 1?0=0 → kết quả = 1 khi 2 đầu 
 Câu hỏi kèm sơ đồ cổng logic; đáp án phụ thuộc hình. Theo tần suất đề thi NMCNTT, đáp án thường là **NAND**.
 *Nguồn:* `Num` (cổng logic); xem ảnh gốc trang 6 của đề.
 
-**25. D** — Thực hiện phép chia cho 0 (trùng nội dung câu 16).
+**25. D** — Thực hiện phép chia cho 0 (xuất hiện ký hiệu NaN).
 *Nguồn:* `Num`.
 
-**26. D** — Trùng nội dung câu 17; đáp án **D** (máy tính chưa thể sáng tạo ngành nghiên cứu mới).
+**26. D** — Máy tính chưa thể sáng tạo ra ngành nghiên cứu mới chưa từng có; đã làm được giọng nói, số hóa dữ liệu, đọc hiểu ảnh.
 *Nguồn:* `AI`.
 
-**27. D** — Trùng nội dung câu 18; đáp án **D** (Tất cả đều đúng).
+**27. D** — Tất cả đều đúng (AI, Big Data, IoT).
 *Nguồn:* `AI`.
 
-**28. A** — Trùng nội dung câu 19; đáp án **A** (Trí tuệ nhân tạo).
+**28. A** — Trí tuệ nhân tạo (ChatGPT).
 *Nguồn:* `AI`.
 
 **29. C** — Thêm, xóa, sửa và truy vấn dữ liệu trên các tập tin có cấu trúc xác định.
