@@ -2,6 +2,12 @@
 
 Học liệu môn Nhập môn CNTT: bộ PDF/DOCX gốc → `markdown/` (đã convert) + web app ôn tập trắc nghiệm (`app/`).
 
+## Giai đoạn hiện tại: PHÁT TRIỂN FEATURE (thêm câu hỏi)
+
+- **Giai đoạn phát triển tính năng**: việc chính bây giờ là **phát triển/thêm câu hỏi trắc nghiệm mới** vào `app/data.json`.
+- **Không cần đọc lại nguồn cũ**: `markdown/Bai-tap-on-thi.md` và `markdown/De-thi-HK1-NMCNTT-24CNTN.md` (và bảng đáp án `đáp_án/`) **đã hoàn tất**, đã được quét sạch vào `data.json`. KHÔNG đọc/chỉnh chúng nữa khi thêm câu hỏi.
+- **Format dữ liệu đã hoàn thiện**: schema của `data.json` (xem phần "Web app") là chuẩn cuối cùng — **không thay đổi schema**, chỉ thêm/sửa câu trong đúng cấu trúc hiện có rồi chạy `build_quiz_data.py` để đồng bộ.
+
 ## Environment (Windows)
 - Python 3.14: `C:\Program Files\Python314\python.exe`. Dùng pwsh.
 - **Phải set `$env:PYTHONIOENCODING='utf-8'` trước mọi lệnh python** nếu muốn in tiếng Việt đúng.
@@ -12,8 +18,7 @@ Học liệu môn Nhập môn CNTT: bộ PDF/DOCX gốc → `markdown/` (đã co
 - `pdfs/` — **nguồn gốc, KHÔNG BAO GIỜ sửa.** 24 tài liệu (PDF + 1 DOCX), dùng `--only` cho thư mục con.
 - `markdown/` — output convert (`18 file nội dung + README.md` + thư mục `.assets` ảnh). Sinh ra từ `pdfs/`, có thể tái tạo.
 - `app/` — **web app ôn tập** (static: `index.html`, `app.js`, `style.css`, `data.json`, `data_backup.js`). `data.json` là nguồn câu hỏi duy nhất; `data_backup.js` là bản cũ, KHÔNG dùng nữa. Không còn `data.js` (đã xoá — trùng `data.json`).
-- `answer/` — bảng đáp án markdown (đã được quét vào `data.json`; không đụng tới trừ khi muốn đổi đáp án nguồn).
-- `more_data_for_nmcntt/` — project tham khảo, có `content/*.js` chứa câu hỏi bổ sung (đã merge một phần); thư mục reference, KHÔNG sửa.
+- `đáp_án/`  — bảng đáp án markdown gốc (`Bai-tap-on-thi.md`, `De-thi-HK1-NMCNTT-24CNTN.md`; đã được quét vào `data.json`). KHÔNG đọc lại nữa — đã hoàn tất.
 - `.tools/` — tessdata (`vie.traineddata`) cho OCR.
 - `scripts/` — toàn bộ tool, bị `.gitignore`. `requirements.txt` có sẵn.
 
@@ -23,7 +28,7 @@ Học liệu môn Nhập môn CNTT: bộ PDF/DOCX gốc → `markdown/` (đã co
 - Câu `{id, stem, options[4], ans(index), ansRaw(chữ), src, note, skip}`. `skip:true` = ẩn khỏi luyện (yêu cầu hình/thiếu DL).
 - `app.js` tự **hoán vị đáp án A-D và thứ tự câu mỗi lượt luyện** (`shuffledQuestion` + Fisher-Yates). Ôn nhanh/đáp án hiển thị theo `data.json` gốc.
 - Hình minh hoạ: field `image` (path tương đối từ `app/`). Đáp án cần hình (cổng logic NAND...) đã được set `ansRaw:"C"`, `skip:false` — **đừng gán lại "?"**.
-- Thêm/sửa đáp án: **sửa trực tiếp `app/data.json`**, KHÔNG tự chạy lại convert từ markdown.
+- Thêm/sửa đáp án: **sửa trực tiếp `app/data.json`**, KHÔNG tự chạy lại convert từ markdown. Sau khi sửa, chạy `python scripts/build_quiz_data.py` để chuẩn hoá (đánh số lại id, bỏ câu trùng stem) rồi kiểm tra `data.json` hợp lệ.
 
 ## Scripts (scripts/, các lệnh phải đặt PYTHONIOENCODING=utf-8)
 - `convert_to_markdown.py` — convert PDF/DOCX → markdown. Cờ: `--no-ocr`, `--ocr-lang vie+eng`, `--only "<thư mục>"`, `--clean --fix-text`, `--verify` (kiểm tra link). Tự dùng `.tools/tessdata`. **Full run mất 5–15 phút.**
@@ -33,12 +38,13 @@ Học liệu môn Nhập môn CNTT: bộ PDF/DOCX gốc → `markdown/` (đã co
 - `build_quiz_data.py` — **chỉ đọc/ghi `app/data.json`** (không còn convert markdown→json). Chuẩn hoá: gộp topic `md-*` trùng vào gốc (map `md-data→num`, `md-cpu→data`...), đánh số lại id, bỏ câu trùng stem. Idempotent — chạy lại an toàn. Sau khi sửa `data.json`, chạy script này để đồng bộ.
 - `exam_curated.txt` — dữ liệu câu hỏi NGUỒN cũ, không còn được script đọc (chỉ tham khảo).
 
-## Pipeline chuẩn khi muốn sửa đáp án/nguồn
-1. Sửa `app/data.json` (hoặc `answer/*.md` để đổi đáp án nguồn).
-2. `python scripts/build_quiz_data.py` (đồng bộ + chuẩn hoá), verify bằng `node --check app/app.js` + load `data.json`.
-3. Phải chạy `--verify` nếu sửa markdown: `python scripts/convert_to_markdown.py --verify → "1132 link, hỏng 0"`.
+## Pipeline chuẩn khi muốn thêm/sửa câu hỏi (giai đoạn phát triển feature)
+1. Sửa trực tiếp `app/data.json` (thêm câu mới hoặc sửa câu có sẵn, đúng schema hiện tại).
+2. `python scripts/build_quiz_data.py` (chuẩn hoá + đồng bộ), verify bằng `node --check app/app.js` + load `data.json`.
+3. KHÔNG cần chạy convert markdown hay `--verify` khi chỉ thêm câu hỏi vào `data.json` (markdown đã hoàn tất). Chỉ chạy `convert_to_markdown.py --verify` nếu có sửa file markdown.
 
 ## Gotchas cụ thể
 - Notes PDF (`Notes/[NOTES] Nhập Môn CNTT.pdf`) là bản quét viết tay: giữ nguyên dưới dạng ảnh trang (`p####_page.jpg`), **không OCR**.
 - `Computer-Science-An-Overview-13th...md` (737 trang) là sách tham khảo tiếng Anh — **KHÔNG so sánh/gộp** với tài liệu khác.
-- Nhiều câu hỏi thuộc chủ đề lặp giữa `bai-tap` và `more_data` — đã merge; không tạo topic `md-*` mới.
+- Câu hỏi bổ sung từ project tham khảo `more_data_for_nmcntt/` đã merge xong vào `data.json` (topic gốc) — project đó **đã xoá**, không tham chiếu nữa; không tạo topic `md-*` mới.
+- Khi thêm câu mới: giữ nguyên `schema`, gắn đúng `src` (short key có trong `sources`), ưu tiên thêm vào topic/đáp án sẵn có, `skip:true` chỉ dùng khi câu yêu cầu hình/thiếu dữ liệu.
